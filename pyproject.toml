@@ -1,0 +1,11 @@
+[project]
+name = "test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "django>=6.0.3",
+    "django-payments[stripe]>=3.0.1",
+    "django-plans-payments>=2.0.2",
+]
